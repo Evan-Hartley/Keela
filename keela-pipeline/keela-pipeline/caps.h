@@ -1,7 +1,7 @@
 //
 // Created by brand on 6/7/2025.
 //
-
+#pragma once
 #ifndef CAPS_H
 #define CAPS_H
 #include <gstreamer-1.0/gst/gst.h>

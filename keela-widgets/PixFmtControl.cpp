@@ -1,15 +1,21 @@
 //
 // Created by brand on 12/20/2025.
 //
+#include <keela-pch/KeelaPCH.h>
 
 #include "keela-widgets/PixFmtControl.h"
-
-#include <spdlog/spdlog.h>
+#include "keela-widgets/AravisController.h"
+#include "keela-widgets/IRecordable.h"
+#include "keela-widgets/IRestartable.h"
+#include "keela-widgets/cameramanager.h"
+#include "keela-widgets/framebox.h"
+#include "keela-widgets/labeledcomboboxtext.h"
+#include "keela-widgets/labeledspinbutton.h"
 
 #include "keela-pipeline/consts.h"
 
 Keela::PixFmtControl::PixFmtControl(std::shared_ptr<CameraManager> cameramanager)
-    : Keela::FrameBox("Pixel Format Control", Gtk::ORIENTATION_VERTICAL),
+    : Keela::FrameBox("Pixel Format Control"),
       m_camera_manager(cameramanager),
       m_format_combo("Pixel Format"),
       m_depth_spin("Bit Depth") {

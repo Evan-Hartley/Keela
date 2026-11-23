@@ -1,14 +1,10 @@
-#include <gtkmm/application.h>
+#include <keela-pch/KeelaPCH.h>
 
 #include "mainwindow.h"
 //
 // Created by brand on 5/25/2025.
 //
 #include <keela-widgets/shader-resources.h>
-#include <plugin_init.h>
-#include <spdlog/cfg/env.h>
-
-#include <iostream>
 
 int main(int argc, char **argv) {
 	spdlog::cfg::load_env_levels();

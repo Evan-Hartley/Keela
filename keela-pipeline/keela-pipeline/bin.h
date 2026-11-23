@@ -1,7 +1,7 @@
 //
 // Created by brand on 5/26/2025.
 //
-
+#pragma once
 #ifndef BIN_H
 #define BIN_H
 #include <gstreamer-1.0/gst/gst.h>

@@ -1,7 +1,6 @@
+#pragma once
 #ifndef CAMERATRACE_H
 #define CAMERATRACE_H
-
-#include "GLTraceRender.h"
 
 namespace Keela {
 // Forward declaration

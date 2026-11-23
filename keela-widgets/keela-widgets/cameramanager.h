@@ -2,24 +2,9 @@
 // Created by brand on 6/3/2025.
 //
 
+#pragma once
 #ifndef CAMERAMANAGER_H
 #define CAMERAMANAGER_H
-#include <aravis-0.8/arv.h>
-#include <keela-pipeline/CameraStreamBin.h>
-#include <keela-pipeline/bin.h>
-#include <keela-pipeline/caps.h>
-#include <keela-pipeline/presentationbin.h>
-#include <keela-pipeline/recordbin.h>
-#include <keela-pipeline/simpleelement.h>
-#include <keela-pipeline/snapshotbin.h>
-#include <keela-pipeline/transformbin.h>
-#include <keela-widgets/AravisController.h>
-
-#include <atomic>
-#include <set>
-
-#include "IRecordable.h"
-#include "IRestartable.h"
 
 #define EVEN_FRAME 0
 #define ODD_FRAME 1

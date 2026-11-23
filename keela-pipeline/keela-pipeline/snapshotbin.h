@@ -1,7 +1,7 @@
 //
 // Created by brand on 6/10/2025.
 //
-
+#pragma once
 #ifndef SNAPSHOTBIN_H
 #define SNAPSHOTBIN_H
 #include "bin.h"

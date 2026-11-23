@@ -2,7 +2,11 @@
 // Created by brand on 6/30/2025.
 //
 
+#include "keela-pch/KeelaPCH.h"
+
 #include "tracewindow.h"
+
+#include "keela-widgets/GLTraceRender.h"
 
 Keela::TraceWindow::TraceWindow() {
 	signal_delete_event().connect(sigc::mem_fun(this, &TraceWindow::on_delete_event));

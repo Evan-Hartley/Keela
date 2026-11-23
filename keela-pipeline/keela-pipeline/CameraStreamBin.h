@@ -1,3 +1,4 @@
+#pragma once
 #ifndef CAMERASTREAMBIN_H
 #define CAMERASTREAMBIN_H
 

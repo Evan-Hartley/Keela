@@ -1,12 +1,9 @@
 //
 // Created by brand on 12/23/25.
 //
-
+#pragma once
 #ifndef KEELA_RANGECONTROL_H
 #define KEELA_RANGECONTROL_H
-#include "framebox.h"
-#include "GLCameraRender.h"
-#include "labeledspinbutton.h"
 
 namespace Keela {
     class RangeControl: public Keela::FrameBox, public IControlGLCameraRenderHeatmap {

@@ -1,3 +1,4 @@
+#pragma once
 #ifndef __GST_KEELA_VIDEO_TEST_SRC_H__
 #define __GST_KEELA_VIDEO_TEST_SRC_H__
 

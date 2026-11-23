@@ -1,7 +1,7 @@
 //
 // Created by brand on 9/1/2025.
 //
-
+#pragma once
 #ifndef EJECTBIN_H
 #define EJECTBIN_H
 #include "bin.h"

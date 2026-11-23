@@ -1,16 +1,10 @@
 //
 // Created by brand on 12/20/2025.
 //
-
+#pragma once
 #ifndef PIXFMTCOMBO_H
 #define PIXFMTCOMBO_H
-#include "AravisController.h"
-#include "IRecordable.h"
-#include "IRestartable.h"
-#include "cameramanager.h"
-#include "framebox.h"
-#include "labeledcomboboxtext.h"
-#include "labeledspinbutton.h"
+
 namespace Keela {
 
 class PixFmtControl final : public Keela::FrameBox, public IRestartable, public IRecordable {

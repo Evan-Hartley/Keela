@@ -1,7 +1,7 @@
 //
 // Created by brand on 7/7/2025.
 //
-
+#pragma once
 #ifndef TRACEBIN_H
 #define TRACEBIN_H
 #include "caps.h"

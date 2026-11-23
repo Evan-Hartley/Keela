@@ -1,14 +1,9 @@
 //
 // Helper functions for using custom Keela plugins
 //
-
+#pragma once
 #ifndef KEELA_PLUGIN_UTILS_H
 #define KEELA_PLUGIN_UTILS_H
-
-#include <aravis-0.8/arv.h>
-#include <gstreamer-1.0/gst/gst.h>
-
-#include <string>
 
 namespace Keela {
 /**

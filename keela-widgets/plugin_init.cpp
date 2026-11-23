@@ -1,14 +1,6 @@
+#include<keela-pch/KeelaPCH.h>
+
 #include "plugin_init.h"
-
-#include <gst/gst.h>
-#include <spdlog/spdlog.h>
-
-#include <filesystem>
-#ifdef _WIN32
-#include <windows.h>
-#else
-#include <unistd.h>
-#endif
 
 namespace Keela {
 std::filesystem::path get_executable_path() {

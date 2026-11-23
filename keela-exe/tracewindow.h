@@ -2,12 +2,9 @@
 // Created by brand on 6/30/2025.
 //
 
+#pragma once
 #ifndef TRACEWINDOW_H
 #define TRACEWINDOW_H
-#include <gtkmm/box.h>
-#include <gtkmm/window.h>
-
-#include "keela-widgets/GLTraceRender.h"
 
 namespace Keela {
 class TraceWindow final : public Gtk::Window {

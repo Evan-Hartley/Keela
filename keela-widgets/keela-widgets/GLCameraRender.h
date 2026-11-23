@@ -1,12 +1,9 @@
 //
 // Created by brand on 6/13/25.
 //
-
+#pragma once
 #ifndef GLCAMERARENDER_H
 #define GLCAMERARENDER_H
-#include <gstreamer-1.0/gst/gst.h>
-#include <gtkmm/glarea.h>
-#include <keela-pipeline/presentationbin.h>
 
 namespace Keela {
 /**

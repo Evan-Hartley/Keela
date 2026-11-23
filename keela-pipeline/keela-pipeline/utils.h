@@ -1,7 +1,7 @@
 //
 // Created by brand on 6/4/2025.
 //
-
+#pragma once
 #ifndef UTILS_H
 #define UTILS_H
 #include <gstreamer-1.0/gst/gst.h>

@@ -1,17 +1,12 @@
 //
 // Created by brand on 6/13/25.
 //
+#include <keela-pch/KeelaPCH.h>
 
 #include "keela-widgets/GLCameraRender.h"
 
-#include <gio/gio.h>
-#include <glad/glad.h>
-#include <glibmm/main.h>
-#include <spdlog/spdlog.h>
-
-#include <utility>
-
 #include "keela-pipeline/consts.h"
+#include <keela-pipeline/presentationbin.h>
 
 Keela::GLCameraRender::GLCameraRender(std::shared_ptr<PresentationBin> bin, IControlGLCameraRenderHeatmap &controller)
     : m_controller(controller) {

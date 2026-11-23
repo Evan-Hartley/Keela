@@ -1,17 +1,9 @@
 //
 // Created by brand on 6/30/2025.
 //
-
+#pragma once
 #ifndef GLTRACERENDER_H
 #define GLTRACERENDER_H
-#include <gtkmm/box.h>
-#include <gtkmm/glarea.h>
-#include <gtkmm/label.h>
-
-#include "cameramanager.h"
-#include "glad/glad.h"
-#include "keela-pipeline/consts.h"
-#include "tracegizmo.h"
 
 namespace Keela {
 /**

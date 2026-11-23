@@ -1,13 +1,10 @@
 //
 // Created by brand on 12/22/2025.
 //
-
+#pragma once
 #ifndef IRECORDABLE_H
 #define IRECORDABLE_H
-#include <sigc++/signal.h>
-#include <spdlog/spdlog.h>
 
-#include <vector>
 namespace Keela {
 /// any object which needs to perform some action upon starting or stopping recording
 /// TODO: need better name?

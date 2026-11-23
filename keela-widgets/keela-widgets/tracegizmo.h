@@ -4,9 +4,6 @@
 
 #ifndef TRACEGIZMO_H
 #define TRACEGIZMO_H
-#include <gtkmm/drawingarea.h>
-
-#include "gizmocontrol.h"
 
 namespace Keela {
 class TraceGizmo : public Gtk::DrawingArea {

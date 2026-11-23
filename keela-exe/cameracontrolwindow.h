@@ -1,21 +1,9 @@
 //
 // Created by brand on 5/30/2025.
 //
-
+#pragma once
 #ifndef CAMERACONTROLWINDOW_H
 #define CAMERACONTROLWINDOW_H
-#include <gtkmm-4.0/gtkmm.h>
-#include <keela-widgets/labeledcomboboxtext.h>
-#include <keela-widgets/labeledspinbutton.h>
-
-#include "../keela-widgets/keela-widgets/cameramanager.h"
-#include "../keela-widgets/keela-widgets/cameratrace.h"
-#include "keela-widgets/GLCameraRender.h"
-#include "keela-widgets/GLTraceRender.h"
-#include "keela-widgets/PixFmtControl.h"
-#include "keela-widgets/RangeControl.h"
-#include "keela-widgets/tracegizmo.h"
-#include "keela-widgets/videopresentation.h"
 
 namespace Keela {
 class CameraControlWindow final : public Gtk::Window,

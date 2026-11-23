@@ -1,7 +1,7 @@
 //
 // Created by brand on 5/31/2025.
 //
-
+#pragma once
 #ifndef WIDGETELEMENT_H
 #define WIDGETELEMENT_H
 #include "elementbase.h"

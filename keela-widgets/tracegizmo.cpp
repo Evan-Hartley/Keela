@@ -1,10 +1,10 @@
 //
 // Created by brand on 6/25/2025.
 //
+#include <keela-pch/KeelaPCH.h>
 
 #include "keela-widgets/tracegizmo.h"
-
-#include <spdlog/spdlog.h>
+#include "keela-widgets/gizmocontrol.h"
 
 Keela::TraceGizmo::TraceGizmo() {
 	add_events(Gdk::POINTER_MOTION_MASK | Gdk::BUTTON_RELEASE_MASK | Gdk::BUTTON_PRESS_MASK);

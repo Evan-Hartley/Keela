@@ -1,7 +1,7 @@
 //
 // Created by brand on 5/26/2025.
 //
-
+#pragma once
 #ifndef RECORDBIN_H
 #define RECORDBIN_H
 #include "FFV1EncodeBin.h"

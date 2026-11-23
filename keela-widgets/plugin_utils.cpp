@@ -1,11 +1,10 @@
 //
 // Helper functions for using custom Keela plugins
 //
+#include <keela-pch/KeelaPCH.h>
 
 #include "keela-widgets/plugin_utils.h"
 
-#include <aravis-0.8/arv.h>
-#include <spdlog/spdlog.h>
 
 namespace Keela {
 

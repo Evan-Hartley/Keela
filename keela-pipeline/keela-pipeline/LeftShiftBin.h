@@ -1,7 +1,7 @@
 //
 // Created by brand on 1/5/2026.
 //
-
+#pragma once
 #ifndef LEFTSHIFTBIN_H
 #define LEFTSHIFTBIN_H
 #include "bin.h"

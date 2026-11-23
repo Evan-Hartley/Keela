@@ -43,6 +43,7 @@ endif ()
 
 enable_testing()
 add_subdirectory(vendor/glad)
+add_subdirectory(keela-pch)
 add_subdirectory(keela-widgets)
 add_subdirectory(keela-pipeline)
 add_subdirectory(keela-exe)

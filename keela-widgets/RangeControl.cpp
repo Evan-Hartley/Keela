@@ -1,12 +1,16 @@
 //
 // Created by brand on 12/23/25.
 //
+#include <keela-pch/KeelaPCH.h>
 
 #include "keela-widgets/RangeControl.h"
+#include "keela-widgets/framebox.h"
+#include "keela-widgets/GLCameraRender.h"
+#include "keela-widgets/labeledspinbutton.h"
 
 #include "keela-pipeline/consts.h"
 
-Keela::RangeControl::RangeControl(): FrameBox("Range", Gtk::ORIENTATION_VERTICAL) {
+Keela::RangeControl::RangeControl(): FrameBox("Range") {
     FrameBox::add(range_check);
     range_spin_min.m_spin.set_digits(2);
     range_spin_max.m_spin.set_digits(2);

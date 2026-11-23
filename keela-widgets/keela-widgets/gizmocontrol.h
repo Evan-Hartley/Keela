@@ -1,10 +1,9 @@
 //
 // Created by brand on 6/26/2025.
 //
-
+#pragma once
 #ifndef GIZMOCONTROL_H
 #define GIZMOCONTROL_H
-#include <gtkmm-4.0/gtkmm.h>
 
 #define HALF(x) (x / 2.0)
 

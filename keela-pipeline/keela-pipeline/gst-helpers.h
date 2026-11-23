@@ -1,7 +1,7 @@
 //
 // Created by brand on 5/28/2025.
 //
-
+#pragma once
 #ifndef GST_HELPERS_H
 #define GST_HELPERS_H
 #include <gst/gst.h>

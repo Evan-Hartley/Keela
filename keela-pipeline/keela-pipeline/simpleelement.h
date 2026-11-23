@@ -1,7 +1,7 @@
 //
 // Created by brand on 5/30/2025.
 //
-
+#pragma once
 #ifndef ELEMENT_H
 #define ELEMENT_H
 #include <gstreamer-1.0/gst/gst.h>

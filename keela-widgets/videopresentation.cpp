@@ -1,4 +1,10 @@
+#include <keela-pch/KeelaPCH.h>
+
 #include "keela-widgets/videopresentation.h"
+#include "keela-widgets/GLCameraRender.h"
+#include "keela-widgets/tracegizmo.h"
+
+#include "keela-pipeline/consts.h"
 
 Keela::VideoPresentation::VideoPresentation(const std::string &label_text,
                                             std::shared_ptr<Keela::PresentationBin> presentation_bin,

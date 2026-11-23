@@ -1,7 +1,7 @@
 //
 // Created by brand on 9/24/2025.
 //
-
+#pragma once
 #ifndef CONSTS_H
 #define CONSTS_H
 #define GRAY8 "GRAY8"

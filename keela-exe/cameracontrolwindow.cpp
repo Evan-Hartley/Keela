@@ -4,10 +4,19 @@
 
 #include "cameracontrolwindow.h"
 
-#include <keela-widgets/framebox.h>
-#include <spdlog/spdlog.h>
-
 #include "keela-pipeline/consts.h"
+
+#include "keela-widgets/labeledcomboboxtext.h"
+#include "keela-widgets/labeledspinbutton.h"
+#include "keela-widgets/framebox.h"
+#include "keela-widgets/keela-widgets/cameramanager.h"
+#include "keela-widgets/keela-widgets/cameratrace.h"
+#include "keela-widgets/GLCameraRender.h"
+#include "keela-widgets/GLTraceRender.h"
+#include "keela-widgets/PixFmtControl.h"
+#include "keela-widgets/RangeControl.h"
+#include "keela-widgets/tracegizmo.h"
+#include "keela-widgets/videopresentation.h"
 
 Keela::CameraControlWindow::CameraControlWindow(const guint id, std::string pix_fmt, bool should_split_frames)
     : camera_manager(std::make_shared<CameraManager>(id, should_split_frames)), pix_fmt_control(camera_manager) {

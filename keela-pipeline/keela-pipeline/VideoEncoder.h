@@ -1,7 +1,7 @@
 //
 // Created by brand on 1/7/26.
 //
-
+#pragma once
 #ifndef KEELA_VIDEOENCODER_H
 #define KEELA_VIDEOENCODER_H
 #include "elementbase.h"

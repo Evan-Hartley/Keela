@@ -2,14 +2,9 @@
 // Created by brand on 5/26/2025.
 //
 
+#pragma once
 #ifndef MAINWINDOW_H
 #define MAINWINDOW_H
-
-#include <gtkmm-4.0/gtkmm.h>
-#include <keela-widgets/labeledspinbutton.h>
-
-#include "cameracontrolwindow.h"
-#include "tracewindow.h"
 
 class MainWindow final : public Gtk::Window {
    public:

@@ -2,19 +2,23 @@
 // Created by brand on 6/3/2025.
 //
 
+#include <keela-pch/KeelaPCH.h>
+
 #include "keela-widgets/cameramanager.h"
-
-#include <arv.h>
-#include <keela-pipeline/utils.h>
-#include <spdlog/spdlog.h>
-
-#include <ctime>
-#include <filesystem>
-#include <sstream>
-#include <stdexcept>
-
-#include "keela-pipeline/recordbin.h"
 #include "keela-widgets/plugin_utils.h"
+#include "keela-widgets/IRecordable.h"
+#include "keela-widgets/IRestartable.h"
+
+#include <keela-pipeline/utils.h>
+#include <keela-pipeline/CameraStreamBin.h>
+#include <keela-pipeline/bin.h>
+#include <keela-pipeline/caps.h>
+#include <keela-pipeline/presentationbin.h>
+#include <keela-pipeline/recordbin.h>
+#include <keela-pipeline/simpleelement.h>
+#include <keela-pipeline/snapshotbin.h>
+#include <keela-pipeline/transformbin.h>
+#include <keela-widgets/AravisController.h>
 
 Keela::CameraManager::CameraManager(guint id, bool split_streams)
     : Bin("camera_" + std::to_string(id)), camera(Keela::get_video_source_name()) {

@@ -1,14 +1,15 @@
 //
 // Created by brand on 5/26/2025.
 //
+#include <keela-pch/KeelaPCH.h>
 
 #include "mainwindow.h"
+#include "cameracontrolwindow.h"
+#include "tracewindow.h"
 
 #include <keela-widgets/labeledspinbutton.h>
 #include <keela-widgets/plugin_utils.h>
-#include <spdlog/spdlog.h>
 
-#include "cameracontrolwindow.h"
 #include "keela-pipeline/consts.h"
 #include "keela-widgets/framebox.h"
 

@@ -1,9 +1,6 @@
+#include <keela-pch/KeelaPCH.h>
+
 #include "keela-widgets/AravisController.h"
-
-#include <spdlog/spdlog.h>
-
-#include <string>
-#include <vector>
 
 namespace Keela {
 

@@ -1,13 +1,10 @@
 //
 // Created by brand on 12/22/2025.
 //
-
+#pragma once
 #ifndef IRESTARTABLE_H
 #define IRESTARTABLE_H
-#include <sigc++/signal.h>
-#include <spdlog/spdlog.h>
 
-#include <vector>
 namespace Keela {
 /// any object that needs to perform some action upon a pipeline restart
 class IRestartable {

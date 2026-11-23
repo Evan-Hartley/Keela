@@ -1,5 +1,7 @@
-#include "keela-widgets/cameratrace.h"
+#include <keela-pch/KeelaPCH.h>
 
+#include "keela-widgets/cameratrace.h"
+#include "keela-widgets/GLTraceRender.h"
 #include "keela-widgets/videopresentation.h"
 
 Keela::CameraTrace::CameraTrace(std::shared_ptr<TraceBin> trace_bin, std::shared_ptr<TraceGizmo> trace_gizmo,

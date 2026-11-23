@@ -1,7 +1,7 @@
 //
 // Created by brand on 5/28/2025.
 //
-
+#pragma once
 #ifndef QUEUEBIN_H
 #define QUEUEBIN_H
 #include <keela-pipeline/bin.h>

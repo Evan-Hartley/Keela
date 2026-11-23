@@ -1,7 +1,7 @@
 //
 // Created by brand on 1/7/26.
 //
-
+#pragma once
 #ifndef KEELA_H264ENCODEBIN_H
 #define KEELA_H264ENCODEBIN_H
 #include "bin.h"

@@ -1,13 +1,6 @@
+#pragma once
 #ifndef VIDEOPRESENTATION_H
 #define VIDEOPRESENTATION_H
-
-#include <gtkmm-4.0/gtkmm.h>
-
-#include <memory>
-
-#include "GLCameraRender.h"
-#include "keela-pipeline/consts.h"
-#include "tracegizmo.h"
 
 namespace Keela {
 class VideoPresentation : public Gtk::Box {

@@ -1,12 +1,6 @@
+#pragma once
 #ifndef ARAVISCONTROLLER_H
 #define ARAVISCONTROLLER_H
-
-#include <aravis-0.8/arv.h>
-#include <gst/gstelement.h>
-
-#include <string>
-#include <utility>  // pair
-#include <vector>
 
 namespace Keela {
 /**

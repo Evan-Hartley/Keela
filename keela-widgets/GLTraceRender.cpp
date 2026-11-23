@@ -1,19 +1,12 @@
 //
 // Created by brand on 6/30/2025.
 //
+#include <keela-pch/KeelaPCH.h>
 
 #include "keela-widgets/GLTraceRender.h"
+#include "keela-widgets/caneramanager.h"
+#include "keela-widgets/tracegizmo.h"
 
-#include <gst/video/video-info.h>
-#include <spdlog/spdlog.h>
-
-#include <bit>
-#include <execution>
-#include <ranges>
-#include <thread>
-#include <utility>
-
-#include "glad/glad.h"
 #include "keela-pipeline/consts.h"
 
 Keela::GLTraceRender::GLTraceRender(const std::shared_ptr<ITraceable> &cam_to_trace)

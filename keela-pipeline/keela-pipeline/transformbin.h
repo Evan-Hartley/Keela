@@ -1,7 +1,7 @@
 //
 // Created by brand on 5/26/2025.
 //
-
+#pragma once
 #ifndef TRANSFORMBIN_H
 #define TRANSFORMBIN_H
 #include "LeftShiftBin.h"
