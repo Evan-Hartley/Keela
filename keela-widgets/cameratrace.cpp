@@ -1,4 +1,4 @@
-#include <keela-pch/KeelaPCH.h>
+#include "../keela-pch/KeelaPCH.h"
 
 #include "keela-widgets/cameratrace.h"
 #include "keela-widgets/GLTraceRender.h"

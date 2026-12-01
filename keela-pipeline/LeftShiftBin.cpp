@@ -2,10 +2,9 @@
 // Created by brand on 1/5/2026.
 //
 
-#include "keela-pipeline/LeftShiftBin.h"
+#include "../keela-pch/KeelaPCH.h"
 
-#include <gst/video/video-format.h>
-#include <gst/video/video-info.h>
+#include "keela-pipeline/LeftShiftBin.h"
 
 #include "keela-pipeline/caps.h"
 #include "keela-pipeline/consts.h"

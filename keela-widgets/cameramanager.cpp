@@ -1,8 +1,8 @@
 //
-// Created by brand on 6/3/2025.
+// Created by brand on 6/3/2025.s
 //
 
-#include <keela-pch/KeelaPCH.h>
+#include "../keela-pch/KeelaPCH.h"
 
 #include "keela-widgets/cameramanager.h"
 #include "keela-widgets/plugin_utils.h"

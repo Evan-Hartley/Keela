@@ -2,6 +2,8 @@
 // Created by brand on 5/30/2025.
 //
 
+#include "../keela-pch/KeelaPCH.h"
+
 #include "cameracontrolwindow.h"
 
 #include "keela-pipeline/consts.h"

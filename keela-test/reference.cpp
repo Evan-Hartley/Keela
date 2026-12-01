@@ -1,8 +1,8 @@
 //
 // Created by brand on 6/3/2025.
 //
-#include <gstreamer-1.0/gst/gst.h>
-#include <gtest/gtest.h>
+
+#include "../keela-pch/KeelaPCH.h"
 
 TEST(Reference, AddCapsFilterToBin) {
 	auto bin = gst_bin_new(nullptr);

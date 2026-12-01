@@ -2,6 +2,8 @@
 // Created by brand on 1/7/26.
 //
 
+#include "../keela-pch/KeelaPCH.h"
+
 #include "keela-pipeline/FFV1EncodeBin.h"
 
 #include "keela-pipeline/caps.h"

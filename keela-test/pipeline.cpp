@@ -1,12 +1,13 @@
 //
 // Created by brand on 5/27/2025.
 //
-#include <gtest/gtest.h>
+
+#include "../keela-pch/KeelaPCH.h"
+
 #include <keela-pipeline/presentationbin.h>
 #include <keela-pipeline/recordbin.h>
 #include <keela-pipeline/simpleelement.h>
 #include <keela-pipeline/transformbin.h>
-#include <spdlog/spdlog.h>
 
 TEST(KeelaPipeline, ConstructBin) {
 	auto bin = Keela::Bin();

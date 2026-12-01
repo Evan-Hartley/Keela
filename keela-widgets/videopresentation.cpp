@@ -1,4 +1,4 @@
-#include <keela-pch/KeelaPCH.h>
+#include "../keela-pch/KeelaPCH.h"
 
 #include "keela-widgets/videopresentation.h"
 #include "keela-widgets/GLCameraRender.h"

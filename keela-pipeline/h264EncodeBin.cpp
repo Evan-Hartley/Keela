@@ -2,9 +2,9 @@
 // Created by brand on 1/7/26.
 //
 
-#include "keela-pipeline/h264EncodeBin.h"
+#include "../keela-pch/KeelaPCH.h"
 
-#include <gst/video/video-info.h>
+#include "keela-pipeline/h264EncodeBin.h"
 
 #include "keela-pipeline/caps.h"
 #include "keela-pipeline/gst-helpers.h"

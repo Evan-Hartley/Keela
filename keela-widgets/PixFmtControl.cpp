@@ -1,7 +1,7 @@
 //
 // Created by brand on 12/20/2025.
 //
-#include <keela-pch/KeelaPCH.h>
+#include "../keela-pch/KeelaPCH.h"
 
 #include "keela-widgets/PixFmtControl.h"
 #include "keela-widgets/AravisController.h"

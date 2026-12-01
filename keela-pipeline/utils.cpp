@@ -1,6 +1,8 @@
 //
 // Created by brand on 6/5/2025.
 //
+#include "../keela-pch/KeelaPCH.h"
+
 #include "keela-pipeline/utils.h"
 
 void Keela::delete_bin(GstBin *bin) {

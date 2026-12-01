@@ -2,7 +2,8 @@
 // Created by brand on 1/11/2026.
 //
 
-#include <gtest/gtest.h>
+#include "../keela-pch/KeelaPCH.h"
+
 #include <keela-pipeline/FFV1EncodeBin.h>
 #include <keela-pipeline/VideoEncoder.h>
 #include <keela-pipeline/bin.h>

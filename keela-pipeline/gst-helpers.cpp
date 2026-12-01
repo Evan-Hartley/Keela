@@ -1,12 +1,9 @@
 //
 // Created by brand on 5/28/2025.
 //
+#include "../keela-pch/KeelaPCH.h"
 
 #include "keela-pipeline/gst-helpers.h"
-
-#include <spdlog/spdlog.h>
-
-#include <stdexcept>
 
 gint Keela::gst_enum_variant_by_nick(GObject *obj, const std::string &propname, const std::string &nickname) {
 	auto cls = G_OBJECT_GET_CLASS(obj);

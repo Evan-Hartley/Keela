@@ -2,9 +2,9 @@
 // Created by brand on 6/7/2025.
 //
 
-#include "keela-pipeline/caps.h"
+#include "../keela-pch/KeelaPCH.h"
 
-#include <spdlog/spdlog.h>
+#include "keela-pipeline/caps.h"
 
 #include "keela-pipeline/utils.h"
 

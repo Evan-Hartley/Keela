@@ -2,11 +2,7 @@
 #include "config.h"
 #endif
 
-#include <gst/base/gstpushsrc.h>
-#include <gst/gst.h>
-#include <gst/video/video.h>
-#include <math.h>
-#include <string.h>
+#include "../keela-pch/KeelaPCH.h"
 
 #include "gstkeelavideotestsrc.h"
 

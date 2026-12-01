@@ -2,12 +2,9 @@
 // Created by brand on 5/28/2025.
 //
 
+#include "../keela-pch/KeelaPCH.h"
+
 #include "keela-pipeline/queuebin.h"
-
-#include <gstreamer-1.0/gst/gst.h>
-#include <spdlog/spdlog.h>
-
-#include <stdexcept>
 
 #include "keela-pipeline/FFV1EncodeBin.h"
 

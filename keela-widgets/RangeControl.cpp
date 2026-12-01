@@ -1,7 +1,7 @@
 //
 // Created by brand on 12/23/25.
 //
-#include <keela-pch/KeelaPCH.h>
+#include "../keela-pch/KeelaPCH.h"
 
 #include "keela-widgets/RangeControl.h"
 #include "keela-widgets/framebox.h"

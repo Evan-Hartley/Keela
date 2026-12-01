@@ -1,4 +1,4 @@
-#include <keela-pch/KeelaPCH.h>
+#include "../keela-pch/KeelaPCH.h"
 
 #include "keela-widgets/AravisController.h"
 

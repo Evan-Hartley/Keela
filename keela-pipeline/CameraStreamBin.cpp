@@ -1,8 +1,6 @@
+#include "../keela-pch/KeelaPCH.h"
+
 #include "keela-pipeline/CameraStreamBin.h"
-
-#include <spdlog/spdlog.h>
-
-#include <stdexcept>
 
 #include "keela-pipeline/utils.h"
 

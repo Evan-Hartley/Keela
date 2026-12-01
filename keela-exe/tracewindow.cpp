@@ -2,7 +2,7 @@
 // Created by brand on 6/30/2025.
 //
 
-#include "keela-pch/KeelaPCH.h"
+#include "../keela-pch/KeelaPCH.h"
 
 #include "tracewindow.h"
 

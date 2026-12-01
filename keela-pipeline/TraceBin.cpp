@@ -2,9 +2,9 @@
 // Created by brand on 7/7/2025.
 //
 
-#include "keela-pipeline/TraceBin.h"
+#include "../keela-pch/KeelaPCH.h"
 
-#include <spdlog/spdlog.h>
+#include "keela-pipeline/TraceBin.h"
 
 #include "keela-pipeline/consts.h"
 #include "keela-pipeline/gst-helpers.h"

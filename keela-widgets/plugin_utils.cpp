@@ -1,7 +1,7 @@
 //
 // Helper functions for using custom Keela plugins
 //
-#include <keela-pch/KeelaPCH.h>
+#include "../keela-pch/KeelaPCH.h"
 
 #include "keela-widgets/plugin_utils.h"
 

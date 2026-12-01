@@ -1,7 +1,7 @@
 //
 // Created by brand on 6/13/25.
 //
-#include <keela-pch/KeelaPCH.h>
+#include "../keela-pch/KeelaPCH.h"
 
 #include "keela-widgets/GLCameraRender.h"
 

@@ -1,4 +1,4 @@
-#include <gtest/gtest.h>
+#include "../keela-pch/KeelaPCH.h"
 
 #include "../keela-widgets/keela-widgets/cameramanager.h"
 #include "keela-pipeline/consts.h"

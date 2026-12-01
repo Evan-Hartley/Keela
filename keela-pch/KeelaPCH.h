@@ -24,7 +24,8 @@
 #endif
 
 
-#include <glad/glad.h>
+#include "../vendor/glad/include/glad/glad.h"
+
 #include <spdlog/spdlog.h>
 #include <spdlog/cfg/env.h>
 #include <gtkmm-4.0/gtkmm.h>
@@ -34,12 +35,19 @@
 #include <gtkmm/label.h>
 #include <gtkmm/glarea.h>
 #include <gtkmm/drawingarea.h>
+#include <gtest/gtest.h>
 #include <aravis-0.8/arv.h>
 #include <gst/gst.h>
 #include <gst/gstelement.h>
+#include <gst/base/gstpushsrc.h>
+#include <gst/gst.h>
+#include <gst/video/video.h>
+#include <gst/video/video-format.h>
 #include <gst/video/video-info.h>
 #include <gstreamer-1.0/gst/gst.h>
 #include <sigc++/signal.h>
 #include <gio/gio.h>
 #include <glibmm/main.h>
 #include <plugin_init.h>
+#include <math.h>
+#include <string.h>

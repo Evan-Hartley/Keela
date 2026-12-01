@@ -1,7 +1,7 @@
 //
 // Created by brand on 6/26/2025.
 //
-#include <keela-pch/KeelaPCH.h>
+#include "../keela-pch/KeelaPCH.h"
 
 #include "keela-widgets/gizmocontrol.h"
 

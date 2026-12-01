@@ -2,9 +2,7 @@
 #ifndef __GST_KEELA_VIDEO_TEST_SRC_H__
 #define __GST_KEELA_VIDEO_TEST_SRC_H__
 
-#include <gst/base/gstpushsrc.h>
-#include <gst/gst.h>
-#include <gst/video/video.h>
+#include "../keela-pch/KeelaPCH.h"
 
 G_BEGIN_DECLS
 

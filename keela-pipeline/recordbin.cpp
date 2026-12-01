@@ -2,12 +2,9 @@
 // Created by brand on 5/26/2025.
 //
 
+#include "../keela-pch/KeelaPCH.h"
+
 #include "keela-pipeline/recordbin.h"
-
-#include <gst/video/video-info.h>
-#include <spdlog/spdlog.h>
-
-#include <stdexcept>
 
 #include "keela-pipeline/caps.h"
 #include "keela-pipeline/gst-helpers.h"
