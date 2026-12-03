@@ -25,6 +25,9 @@ add_compile_definitions(SPDLOG_ACTIVE_LEVEL=SPDLOG_LEVEL_TRACE) # generate SPDLO
 pkg_search_module(GIO REQUIRED IMPORTED_TARGET gio-2.0)
 pkg_search_module(ARAVIS REQUIRED IMPORTED_TARGET aravis-0.8)
 
+pkg_search_module(GLIBMM REQUIRED IMPORTED_TARGET glibmm-2.68)
+pkg_search_module(GIOMM REQUIRED IMPORTED_TARGET giomm-2.68)
+
 # compile the keela-videotestsrc plugin if enabled
 if (ENABLE_KEELA_VIDEOTESTSRC)
     pkg_search_module(GST_BASE REQUIRED IMPORTED_TARGET gstreamer-base-1.0)

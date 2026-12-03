@@ -13,4 +13,4 @@ ELSE()
         tracewindow.h)
 ENDIF()
 
-target_link_libraries(Keela PRIVATE keela-widgets keela-pipeline PkgConfig::GSTREAMER PkgConfig::GTKMM4 PkgConfig::SPDLOG)
+target_link_libraries(Keela PRIVATE keela-widgets keela-pipeline PkgConfig::GSTREAMER PkgConfig::GLIBMM PkgConfig::GIOMM PkgConfig::GTKMM4 PkgConfig::SPDLOG)

@@ -28,6 +28,10 @@
 
 #include <spdlog/spdlog.h>
 #include <spdlog/cfg/env.h>
+#include <gio/gio.h>
+#include <glibmm-2.68/glibmm/main.h>
+#include <glibmm-2.68/glibmm.h>
+#include <giomm-2.68/giomm.h>
 #include <gtkmm-4.0/gtkmm.h>
 #include <gtkmm/application.h>
 #include <gtkmm/box.h>
@@ -46,8 +50,6 @@
 #include <gst/video/video-info.h>
 #include <gstreamer-1.0/gst/gst.h>
 #include <sigc++/signal.h>
-#include <gio/gio.h>
-#include <glibmm/main.h>
 #include <plugin_init.h>
 #include <math.h>
 #include <string.h>

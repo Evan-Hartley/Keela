@@ -36,7 +36,7 @@ InstallPkg()
     else
         echo -e "${bold}${txtgrn}Successfully installed $PkgName.${txtrst}"
     fi
-} 
+}
 
 KeelaInstallPkgs()
 {
@@ -69,7 +69,6 @@ case "$yn" in
     [Nn]*) echo -e "${bold}${txtylw}Skipping dependency package installation/update step.${txtrst}" ;;
     *)     echo "Invalid input. Please answer y or n." ;;
 esac
-
 
 cd "${buildDir}"
 
