@@ -15,9 +15,26 @@ Makers:<br>
 
 - Download [Keela](https://github.com/Evan-Hartley/Keela)
 - Install [MSYS2 MinGW](https://www.msys2.org/)
-- Add mingw64 bin directory to PATH env variable (by default this will be C:\msys64\mingw64\bin)
+<!--- Add mingw64 bin directory to PATH env variable (by default this will be C:\msys64\mingw64\bin)-->
+- Add ucrt bin directory to PATH env variable (by default this will be C:\msys64\ucrt64\bin)
 - Open a mingw64 terminal via the windows search bar
-- install the following dependencies via pacman: `$pacman -S <package-name>`
+- install the following dependencies via pacman: `$pacman -Sy <package-name>`
+    - `mingw-w64-ucrt-x86_64-pkg-config`
+    - `mingw-w64-ucrt-x86_64-toolchain`
+    - `mingw-w64-ucrt-x86_64-cmake`
+    - `mingw-w64-ucrt-x86_64-gtkmm3`
+    - `mingw-w64-ucrt-x86_64-gstreamer`
+    - `mingw-w64-ucrt-x86_64-gst-plugins-base`
+    - `mingw-w64-ucrt-x86_64-gst-plugins-good`
+    - `mingw-w64-ucrt-x86_64-gst-plugins-bad`
+    - `mingw-w64-ucrt-x86_64-gst-plugins-ugly`
+    - `mingw-w64-ucrt-x86_64-gst-libav`
+    - `mingw-w64-ucrt-x86_64-spdlog`
+    - `mingw-w64-ucrt-x86_64-aravis`
+    - `mingw-w64-ucrt-x86_64-aravis-gst`
+    - `mingw-w64-ucrt-x86_64-tbb`
+    - `mingw-w64-ucrt-x86_64-ninja`
+<!--- install the following dependencies via pacman: `$pacman -S <package-name>`
     - `mingw-w64-x86_64-pkg-config` (sometimes this is preinstalled with MSYS2 MinGW)
     - `mingw-w64-x86_64-toolchain`
     - `mingw-w64-x86_64-cmake`
@@ -32,11 +49,13 @@ Makers:<br>
     - `mingw-w64-x86_64-aravis`
     - `mingw-w64-x86_64-aravis-gst`
     - `mingw-w64-x86_64-tbb`
+-->
 - **(Optional)** if you like, in a fresh terminal, run the command `gst-inspect-1.0` to confirm gstreamer is installed
 - run the following commands in the repository directory
     - `mkdir build && cd build`
-    - `cmake .. -G ``MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release`
-    - `mingw32-make -j$(nproc)`
+    - `cmake .. -G "MinGW Makefiles" -DCMAKE_BUILD_TYPE=Release`
+    <!--- `mingw32-make -j$(nproc)`-->
+    - `cmake --build . -j`
 
 ### Linux
 
