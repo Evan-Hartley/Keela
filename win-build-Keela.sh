@@ -2,7 +2,7 @@
 
 if [[ "$#" < 1 ]]; then
     echo ' '
-    echo "For faster build use the command: bash build-Keela.sh <job-number>"
+    echo "For faster build use the command: bash win-build-Keela.sh <job-number>"
     echo "<job-number> max = # of computer processors"
     echo "<job-number> should be a multiple of 4"
     echo "Cancel current build using: Ctl+C"

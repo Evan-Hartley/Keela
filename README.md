@@ -37,7 +37,7 @@ Download [libusbK](https://sourceforge.net/projects/libusbk/) from link and run 
 - **(Optional)** if you like, in a fresh terminal, run the command `gst-inspect-1.0` to confirm gstreamer is installed
 - After the build is complete, navigate to the Keela-Setup.exe file
 - Double-click on `Keela-Setup.exe` to run installer
-- Now follow instructions from "Windows General Instructions - Running Keela"
+- Now follow instructions from "Running Keela"
 
 ### Linux
 
@@ -54,7 +54,7 @@ Download [libusbK](https://sourceforge.net/projects/libusbk/) from link and run 
 - **(Optional)** if you like, in a fresh terminal, run the command `gst-inspect-1.0` to confirm gstreamer is installed
 - After the build is complete, navigate to the Keela-Setup.exe file
 - Double-click on `Keela-Setup.exe` to run installer
-- Now follow instructions from "Windows General Instructions - Running Keela"
+- Now follow instructions from "Running Keela"
 
 ### Additional Linux Building Options
 
@@ -83,6 +83,19 @@ cmake ..
 make keela -j$(nproc)
 ```
 
+## MacOS
+- Open macOS Terminal
+- Install Homebrew using the following command:
+    - `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
+- Install git using the command: `brew install git`
+- Download [Keela](https://github.com/Evan-Hartley/Keela) using the git command:
+    - `git clone https://github.com/Evan-Hartley/Keela.git <target-location>`
+- Use the `cd "C:\<file-path-from-root>"` command to navigate into the main Keela directory
+- Run the following command in the repository directory using mingw64 terminal:
+    - `bash mac-build-Keela.sh`
+- After the build is complete, navigate to the Keela-Setup.exe file
+- Double-click on `Keela-Setup.exe` to run installer
+- Now follow instructions from "Running Keela"
 
 # If Camera Driver Error Occurs
 
